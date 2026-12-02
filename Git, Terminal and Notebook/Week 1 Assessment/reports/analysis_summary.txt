@@ -1,0 +1,7 @@
+Employee Data Analysis - Summary
+
+1. Total employees: 8
+2. Total columns: 5
+3. Overall average salary: 58500
+4. Highest average salary department: IT
+5. Employees from Chennai: 4
